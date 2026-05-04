@@ -1,2 +1,2 @@
-# GlagkyStandart
-# GlagkyStandart
+# РовныеПоверхности
+# rovnyepoverhnosti
